@@ -23,3 +23,7 @@ Le projet inclut Dear ImGui 1.91.9b et sa licence dans `imgui`. Aucune biblioth�
 Lance Deezer Desktop et Discord Desktop, puis ouvre `DeezerStatus.exe`. Active l’affichage de l’activité dans les paramètres de confidentialité Discord. La croix réduit l’application dans la zone de notification.
 
 Le client ID Discord est configuré dans `main.cpp`.
+
+## Aperçu
+
+![Aperçu de Deezer Status](images/apercu.png)
